@@ -1330,7 +1330,9 @@ button.lfTrigger:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .titleScreen .nightEntry svg{color:#b5d6ff}
 .titleScreen .nightEntry:hover,.titleScreen .nightEntry:hover svg{color:#c8f6ff}
 body[data-mode="liminal"] #play{--gold:#b9e3e8;--bright:#d6effd;--paper:#dce7f4;--glass:#071223b5;color:var(--paper)}
-body[data-mode="liminal"] #hud :is(#info,#bottom,#gameNav,#cue){transition:opacity 1.31s ease}
+/* Establish translucent layers during the opening dissolve. Otherwise the
+   first hint fade has to composite the minimap and blurred panels mid-walk. */
+body[data-mode="liminal"] #hud :is(#info,#bottom,#gameNav,#cue){opacity:.999;transition:opacity 1.31s ease}
 body[data-mode="liminal"] #hud :is(#info,#bottom,#gameNav button,#cue,#lesson){border-color:#9eb6ee29}
 body[data-mode="liminal"] #hud.still :is(#info,#cue){opacity:.28}
 body[data-mode="liminal"] #hud.still :is(#bottom,#gameNav){opacity:.54}
