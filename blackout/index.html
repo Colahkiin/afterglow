@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-demo="blackout">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b141d">
+<meta name="description" content="A survival horror demo set in a darkened mall. Scavenge weapons, restore power and reach the exit before the horde catches you.">
+<meta property="og:title" content="Blackout — Afterglow">
+<meta property="og:description" content="A survival horror demo set in a darkened mall. Scavenge weapons, restore power and reach the exit before the horde catches you.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://colahkiin.github.io/afterglow/blackout/">
+<meta property="og:image" content="https://colahkiin.github.io/afterglow/blackout/blackout.jpg">
+<link rel="canonical" href="https://colahkiin.github.io/afterglow/blackout/">
+<title>Blackout — Afterglow</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23091420'/%3E%3Cpath fill='%23f8d799' d='M20 1 Q21 19 37 20 Q21 21 20 39 Q19 21 3 20 Q19 19 20 1'/%3E%3C/svg%3E">
+<link rel="preload" href="display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=84969312d95e893d">
+</head>
+<body>
+<canvas id="world" aria-label="Blackout survival demo in first or third person" tabindex="-1"></canvas>
+<div id="play">
+ <div id="hud"></div>
+ <div id="bites" hidden></div>
+ <div id="guideCall" hidden></div>
+ <div id="styleCall" hidden></div>
+ <div id="inspectCall" hidden></div>
+ <div id="invite" hidden></div>
+ <div id="playhouse"></div>
+ <div id="touch">
+  <div id="joy"><i></i></div>
+  <button data-do="run" id="jog" aria-label="Toggle sprint"></button>
+  <button data-do="focus" id="lens" aria-label="Toggle zoom"></button>
+  <button data-do="action" id="shutter" aria-label="Shutter"></button>
+ </div>
+ <div id="flashscreen"></div>
+</div>
+<div id="menu"></div>
+<div id="notice" role="status" aria-live="polite"></div>
+<div id="loading">
+ <div class="loaderMark"><svg viewBox="0 0 48 48" width="65" height="65"><circle cx="24" cy="24" r="19" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4" fill="none"/><path fill="currentColor" d="M24 0 Q25 23 45 24 Q25 25 24 48 Q23 25 3 24 Q23 23 24 0Z"/></svg></div>
+ <h1>Blackout</h1>
+ <p class="small">Afterglow &nbsp; · &nbsp; Playable demo</p>
+ <div class="loadingTrack" role="progressbar" aria-label="Preparing the mall" aria-valuemin="0" aria-valuemax="100" aria-valuenow="5"><i></i></div>
+ <div id="status" role="status">Opening the atrium…</div>
+ <noscript>Enable JavaScript to play this 3D game.</noscript>
+</div>
+<script defer src="game.js?v=98dc340c0ead660c"></script>
+</body>
+</html>

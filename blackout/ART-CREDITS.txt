@@ -1,0 +1,110 @@
+AFTERGLOW  /  BLACKOUT
+Character and art notices
+
+Mina Atelier VI — Portrait III
+The player uses the project owner's Mina design, the Atelier groom and the
+character exported with Humanoit. The cast shares retargeted hand geometry.
+The original character export carries the following publisher notice.
+
+For assets from Epic Games, retain the applicable notices and review the publisher terms before sharing.
+https://www.unrealengine.com/eula/unrealengine
+Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+
+Local art production
+ComfyUI Desktop, Qwen Image studio references and Pixal3D reconstructions.
+MiniMax H3 generated the motion studies. Tracked, filtered poses are combined
+with procedural animation in game. The Blackout menu portrait and inventory
+renders were made directly with the game engine.
+
+Photo references and derived game assets
+Each corresponding reconstructed prop and its inventory render is offered
+under the same Creative Commons license listed for its source below.
+Changes include background removal where needed, single-view reconstruction
+in Pixal3D, cleaning and adjusting the geometry, baking textures, simplifying
+the game mesh, redrawing exterior silhouettes and overlapping panels, adding
+bevels, surface finishes, baked shading, original lettering and alternate
+animation layers, and rendering the preview. The notice applies
+to these individual assets. Other assets retain their own terms.
+
+“Fire axe.jpg” by Fotokannan
+https://commons.wikimedia.org/wiki/File:Fire_axe.jpg
+CC BY-SA 3.0 Unported
+https://creativecommons.org/licenses/by-sa/3.0/
+
+“HK416.jpg” by Dybdal, with image cleanup by Francis Flinch
+https://commons.wikimedia.org/wiki/File:HK416.jpg
+CC BY-SA 2.0 Generic
+https://creativecommons.org/licenses/by-sa/2.0/
+
+“HK MP5 noBG.png” by Dybdal / Mattes
+https://commons.wikimedia.org/wiki/File:HK_MP5_noBG.png
+CC BY-SA 3.0 Unported
+https://creativecommons.org/licenses/by-sa/3.0/
+
+“Koalorka H&K P30L noBG.png” by Koalorka
+https://commons.wikimedia.org/wiki/File:Koalorka_H%26K_P30L_noBG.png
+CC BY-SA 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Additional visual studies
+These miniature, costume and theatre prop photographs informed the visual
+review. The photographs themselves are not distributed with this project.
+
+Mini Times miniature gallery, One Sixth Outfitters
+https://onesixthoutfitters.com/1-6-scale-hk416-assault-rifle-6-styles-by-mini-times/
+One Sixth Outfitters and Rattlesnake Toys miniature photographs
+https://onesixthoutfitters.com/1-6-scale-h-k-mp5-submachine-gun/
+https://cdn11.bigcommerce.com/s-gq6r5nwhjy/images/stencil/1280x1280/products/6236/13950/mp5-a__81110.1643946314.JPG?c=1
+Airsoft3D costume prop gallery
+https://blastersbb.myshopify.com/products/airsoft3d-j-w-pistol-movie-prop-pe-with-removable-compensator-inspired-by-john-wick-movies-cosplay-gun-replica
+On the Square Emporium and Dependable Expendables foam prop photographs
+https://onthesquareemporium.com/product/red-fire-axe-soft-foam-weapon/
+https://www.dependableexpendables.com/collections/safe-stunt-props-weapons/products/36-inch-firefighter-firemans-axe-urethane-foam-rubber-stunt-prop
+
+Running posture and motion
+--------------------------
+The following clips and stills informed the animation review. The timing,
+pose curves and game renders are original. No footage or stills are bundled.
+
+Artur Szczubelek, Soldier with Rifle Running in Tunnel, Pexels
+https://www.pexels.com/video/soldier-with-rifle-running-in-tunnel-13740641/
+The Division 2 Traversal Examples, YouTube
+https://www.youtube.com/watch?v=ufvR-dBW8Qg
+IGN, 12 Minutes of Division 2 Sharpshooter Gameplay, E3 2018
+https://www.youtube.com/watch?v=QSUVtKPIKaY
+Crushpixel studio running photographs
+https://www.crushpixel.com/stock-photo/running-soldier-with-rifle-isolated-3266341.html
+https://www.crushpixel.com/stock-photo/running-soldier-with-rifle-isolated-3266339.html
+https://www.crushpixel.com/stock-photo/soldier-running-with-rifle-isolated-3266343.html
+
+Camera, gesture and audio studies
+---------------------------------
+These five YouTube clips informed the framing, cloth timing, sound envelopes
+and room response. See BLACKOUT-AUDIO.txt for recording and music credits.
+No music, images, samples or video from these clips ship with the project.
+
+H&K MP5 Mini Reel
+https://www.youtube.com/watch?v=QFBDPfpb7II
+Quick MP5 animation
+https://www.youtube.com/watch?v=Y42NrLSCpcY
+M4 PDW animation, gesture timing
+https://www.youtube.com/watch?v=iBQvvTjUDiU
+MK23 SOCOM Animation, framing only
+https://www.youtube.com/watch?v=Ezu44V4IHFM
+POV HK-416 Shooting Test, No Commentary, primary rifle sound study
+https://www.youtube.com/watch?v=2v7v9c5yifA
+
+Blackout movement and materials
+-------------------------------
+Whitefoxn, Left 4 Dead 2 gameplay, first-person axe timing study
+https://www.youtube.com/watch?v=uJPsIOxqbjg&t=374s
+Both swing performances and the fifth equipment illustration were created
+for Afterglow. No assets or audio from the reference game are included.
+Local ComfyUI and Qwen Image studies informed the wool, mineral and graphite
+surface fields. The game uses processed maps and the existing Humanoit rig.
+
+The project is independent. No endorsement by the photographers, publishers,
+property owners, tool developers or brands depicted is implied.
+
+Three.js and font licenses are included alongside this file.
